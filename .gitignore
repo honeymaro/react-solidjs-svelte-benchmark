@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-diagnostic/
+test-results/
+*.tsbuildinfo
+
+# Measurement data. The five final-* batches in runs.jsonl are the evidence every
+# number in REPORT.md rests on, and noise.json holds the governing floors, so both
+# are tracked. Superseded revision-1 batches and the untruncated run logs are not:
+# they are reproducible by re-running, and no published number depends on them.
+bench/logs/
+bench/results/*
+!bench/results/runs.jsonl
+!bench/results/noise.json

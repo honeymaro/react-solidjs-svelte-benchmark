@@ -1,0 +1,20 @@
+{
+  "name": "framework-runtime-cost-benchmark",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build": "pnpm --filter \"./apps/*\" build",
+    "bench": "node bench/run.mjs",
+    "bench:smoke": "node bench/run.mjs --smoke",
+    "bench:noise": "node bench/run.mjs --noise",
+    "analyze": "node bench/analyze.mjs",
+    "typecheck": "tsc -b packages/core apps/react-naive"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1",
+    "typescript": "6.0.3"
+  }
+}

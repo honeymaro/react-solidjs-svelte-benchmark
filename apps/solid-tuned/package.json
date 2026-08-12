@@ -1,0 +1,19 @@
+{
+  "name": "@bench/solid-tuned",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "vite build --mode l0 && vite build --mode l1",
+    "preview": "vite preview --outDir dist"
+  },
+  "dependencies": {
+    "@bench/core": "workspace:*",
+    "solid-js": "1.9.14"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "vite": "8.2.1",
+    "vite-plugin-solid": "2.11.14"
+  }
+}
